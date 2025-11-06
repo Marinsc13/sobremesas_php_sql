@@ -1,0 +1,93 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('img/ChatGPT\ Image\ 6\ de\ nov.\ de\ 2025\,\ 16_03_45.png'); 
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed;
+    color: #5a3e36;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    color: #d86b9a;
+    margin: 40px auto; /* centraliza horizontalmente */
+    background-color: white;
+    padding: 10px 20px;
+    width: 30%;
+    text-align: center;
+    border: 2px solid #f5a3c7; /* borda rosinha */
+    border-radius: 10px; /* bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* leve sombra */
+    font-weight: bold;
+}
+
+form {
+    background-color: #ffe9f2;
+    border: 2px solid #f8bcd0;
+    border-radius: 15px;
+    padding: 20px;
+    width: 320px;
+    margin: 30px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #d6a3b3;
+    border-radius: 8px;
+    background-color: #fff;
+    font-size: 14px;
+}
+
+form input[type="submit"] {
+    background-color: #ffb6c1;
+    color: #5a3e36;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #f88db2;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: #f8bcd0;
+    color: #5a3e36;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+td {
+    background-color: #fff7f8;
+    padding: 10px;
+    border-bottom: 1px solid #f3d6de;
+}
+
+tr:nth-child(even) td {
+    background-color: #ffe9f2;
+}
+
+table tr:hover td {
+    background-color: #fddde6;
+    transition: background-color 0.3s;
+}
